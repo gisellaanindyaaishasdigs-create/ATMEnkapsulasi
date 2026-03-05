@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ATMEnkapsulasi", "ATMEnkapsulasi\ATMEnkapsulasi.csproj", "{EADC3651-9B55-4519-80A1-5AFB17FDC9AB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EADC3651-9B55-4519-80A1-5AFB17FDC9AB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EADC3651-9B55-4519-80A1-5AFB17FDC9AB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EADC3651-9B55-4519-80A1-5AFB17FDC9AB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EADC3651-9B55-4519-80A1-5AFB17FDC9AB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6DDEBAAF-2542-420B-9B4C-3E391ADD3724}
+	EndGlobalSection
+EndGlobal
